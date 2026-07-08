@@ -471,11 +471,11 @@ p { margin-bottom: 1rem; }
 .class-card::before {
   content: counter(class-num, decimal-leading-zero);
   position: absolute;
-  top: -14px;
-  right: 6px;
+  top: .75rem;
+  right: .9rem;
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 3.6rem;
+  font-size: 2.6rem;
   color: var(--color-bg-watermark);
   z-index: 0;
   line-height: 1;
@@ -635,6 +635,7 @@ p { margin-bottom: 1rem; }
   align-items: stretch;
 }
 .plan-card {
+  position: relative;
   background: #fff;
   border: 1px solid var(--color-border);
   padding: 2rem 1.75rem;
@@ -646,7 +647,15 @@ p { margin-bottom: 1rem; }
   border-color: var(--color-blue);
   box-shadow: 0 14px 28px rgba(28,167,224,.16);
 }
-.plan-card .ribbon-tag { align-self: flex-start; }
+.plan-card .ribbon-tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  padding: .45rem 1.1rem .45rem 1.5rem;
+  font-size: .78rem;
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%);
+}
 .plan-title { font-size: 1.35rem; margin-bottom: 1.1rem; }
 .plan-title span {
   display: block;
